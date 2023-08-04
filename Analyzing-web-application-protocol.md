@@ -9,3 +9,18 @@ packets).
 Your browser should display a very simple, one-line HTML file.  
 5. Stop Wireshark packet capture.
 
+![Screenshot_0](https://github.com/aakashraajkumar/Internert_protocol_task3/assets/73184652/e3cea6b6-26d1-4fac-bc2b-cbcc7e08aad3)
+
+**By looking at the information in the HTTP GET and response messages, answer the following **
+**questions.**
+
+1. Is your browser running HTTP version 1.0 or 1.1? What version of HTTP is the server running?
+
+**Browser version**
+![Screenshot_1](https://github.com/aakashraajkumar/Internert_protocol_task3/assets/73184652/9ae86486-79cc-4436-ac6a-0c224c76b26d)
+
+**Server version**
+
+
+
+
