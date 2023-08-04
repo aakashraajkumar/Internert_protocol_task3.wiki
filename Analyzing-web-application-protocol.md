@@ -11,8 +11,7 @@ Your browser should display a very simple, one-line HTML file.
 
 ![Screenshot_0](https://github.com/aakashraajkumar/Internert_protocol_task3/assets/73184652/e3cea6b6-26d1-4fac-bc2b-cbcc7e08aad3)
 
-**By looking at the information in the HTTP GET and response messages, answer the following **
-**questions.**
+**By looking at the information in the HTTP GET and response messages, answer the following questions.**
 
 1. Is your browser running HTTP version 1.0 or 1.1? What version of HTTP is the server running?
 
@@ -50,6 +49,11 @@ Your browser should display a very simple, one-line HTML file.
 7. By inspecting the raw data in the packet content window, do you see any headers within the data that are not displayed in the packet-listing window? If so, name one.
 
 ![Screenshot_9](https://github.com/aakashraajkumar/Internert_protocol_task3/assets/73184652/817af719-371d-43ac-8c7b-97e5bf9a4115)
+
+**2. Before performing the steps below, ensure your browser’s cache is empty.**
+
+8. Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET?
+
 
 
 
