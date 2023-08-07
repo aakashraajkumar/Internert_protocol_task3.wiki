@@ -71,7 +71,7 @@ SINCE:” header?
 11. What is the HTTP status code and phrase returned from the server in response to this second HTTP GET? Did the server explicitly return the file’s contents? Explain.
 
 The server didn't return the file's of the contents since the browser loaded it from the cache. 
-![Screenshot (63)](https://github.com/aakashraajkumar/Internert_protocol_task3/assets/73184652/1d7caaf8-956f-46d7-bb70-fb3c13e02682)
+![Screenshot_10](https://github.com/aakashraajkumar/Internert_protocol_task3/assets/73184652/8d9d1324-8a70-4519-987c-2037d082161e)
 
 **3. Start up your web browser, and make sure your browser’s cache is cleared.**
 
